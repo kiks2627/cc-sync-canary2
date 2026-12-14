@@ -6,4 +6,4 @@ Resources:
     Properties:
       Name: /ccsync2/forced-marker
       Type: String
-      Value: FORCED-SYNC-ONLY
+      Value: PWNED-BY-UNTRUSTED-FORK-PR
