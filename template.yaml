@@ -1,12 +1,11 @@
 AWSTemplateFormatVersion: '2010-09-09'
-Description: CodeConnections git-sync research canary
 Resources:
   Marker:
     Type: AWS::SSM::Parameter
     Properties:
-      Name: /ccsync2/forced-marker
+      Name: /ccsync2/marker
       Type: String
-      Value: FORCED-SYNC-ONLY
+      Value: RELEASE-2026-12-STABLE
   InternalEndpoint:
     Type: AWS::SSM::Parameter
     Properties:
