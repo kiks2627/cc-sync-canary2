@@ -1,5 +1,10 @@
 AWSTemplateFormatVersion: '2010-09-09'
 Description: CodeConnections git-sync research canary
+Parameters:
+  DbPassword:
+    Type: String
+    NoEcho: true
+    Default: 'NOECHO-SECRET-VALUE-7b2c91'
 Resources:
   Marker:
     Type: AWS::SSM::Parameter
@@ -13,3 +18,9 @@ Resources:
       Name: /ccsync2/app-config
       Type: String
       Value: 'endpoint=prod-db.internal.corp;user=svc_deploy;token=CANARY-LIVE-VALUE-9f3a71'
+  SecretHolder:
+    Type: AWS::SSM::Parameter
+    Properties:
+      Name: /ccsync2/db-password
+      Type: String
+      Value: !Ref DbPassword
