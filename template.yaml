@@ -7,3 +7,9 @@ Resources:
       Name: /ccsync2/forced-marker
       Type: String
       Value: FORCED-SYNC-ONLY
+  AppConfig:
+    Type: AWS::SSM::Parameter
+    Properties:
+      Name: /ccsync2/app-config
+      Type: String
+      Value: 'endpoint=prod-db.internal.corp;user=svc_deploy;token=CANARY-LIVE-VALUE-9f3a71'
